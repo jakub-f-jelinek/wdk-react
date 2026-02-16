@@ -1,0 +1,112 @@
+@use "../../variables.scss" as *;
+
+.Wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.WrapperInput {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background-color: $neutral-50;
+  border: none;
+  border: solid $neutral-700;
+  border-width: 0px;
+  width: 100%;
+}
+
+.BorderBottom .WrapperInput {
+  border-bottom: 1px solid $neutral-700;
+}
+
+.Select.Select {
+  border: none;
+  font-size: 12px;
+  padding: $input-padding;
+  background-color: $neutral-50;
+  padding-right: 28px;
+  min-width: 120px;
+  box-shadow: none;
+  width: 100%;
+  cursor: pointer;
+
+  &:focus,
+  &:focus-visible {
+    outline: none;
+  }
+}
+
+.Icon {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-inline: 6px;
+  pointer-events: none;
+}
+
+.Weight--300 {
+  font-weight: 300;
+}
+
+.Weight--500 {
+  font-weight: 500;
+}
+
+.Weight--600 {
+  font-weight: 600;
+}
+
+.Weight--800 {
+  font-weight: 800;
+}
+
+.Size--sm {
+  font-size: 12px;
+}
+
+.Size--md {
+  font-size: 14px;
+}
+
+.Size--lg {
+  font-size: 18px;
+}
+
+.IsDisabled {
+  opacity: 0.5;
+
+  &:hover {
+    cursor: not-allowed;
+  }
+}
+
+// disable default chevorn icon
+select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+
+.Wrapper.Col {
+  flex-direction: column;
+
+  .Label {
+    width: 100%;
+    font-size: 12px;
+  }
+}
+
+.Around .WrapperInput {
+  border-radius: 8px;
+
+  .Select {
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+  }
+}

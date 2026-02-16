@@ -1,0 +1,208 @@
+@use "../../../../shared/variables.scss" as *;
+
+.Form {
+  display: flex;
+  flex-direction: column;
+  width: calc(100% - 48px);
+  padding-inline: 36px;
+  gap: 8px;
+}
+
+.Box {
+  background-color: $primary-color-100;
+  padding: 24px;
+  border-radius: 8px;
+}
+
+.FullWidth {
+  grid-template-columns: 1fr;
+}
+
+.Cols {
+  display: grid;
+  column-gap: 8px;
+  grid-template-columns: 1fr 1fr;
+}
+
+.ColsOne {
+  display: grid;
+  column-gap: 8px;
+  grid-template-columns: 1fr;
+}
+
+.ColsThree {
+  display: grid;
+  column-gap: 8px;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.Subheading {
+  font-size: 12px;
+  margin-bottom: 14px;
+  display: block;
+}
+
+.InputWrapper {
+  margin-top: 8px;
+}
+
+.Label {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.Select {
+  border-radius: 8px;
+  margin-block: 8px;
+}
+
+.Date {
+  font-size: 10px;
+}
+
+.ErrorText {
+  font-size: 12px;
+  color: $error-text;
+  margin-top: 0;
+}
+
+.ErrorBox {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.SearchBox {
+  position: relative;
+}
+
+.SearchResultBox {
+  width: 100%;
+  max-height: 220px;
+  top: 38px;
+  left: 0;
+  background-color: #fff;
+  border-radius: $template-radius;
+  overflow-y: auto;
+  border: 1px solid $neutral-300;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  z-index: -100;
+  display: none;
+}
+
+.Active.Active {
+  position: absolute;
+  z-index: 100;
+  display: block;
+}
+
+.ResultItem {
+  display: flex;
+  flex-direction: row;
+  padding-block: 8px;
+  padding-inline: 8px;
+  margin-inline: 12px;
+
+  border-color: $neutral-300;
+  border-bottom-width: 1px;
+  border-top-width: 0;
+  border-left-width: 0;
+  border-right-width: 0;
+  border-style: solid;
+  width: calc(100% - 40px);
+
+  &:hover {
+    background-color: $neutral-50;
+    cursor: pointer;
+  }
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+.EmptyState {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 120px;
+  color: $neutral-500;
+}
+
+.ResultItemName {
+  flex: 1;
+  align-self: center;
+  font-size: 12px;
+}
+
+.ResultItemButton {
+  margin-left: auto;
+}
+
+.LoadingStateWrapper {
+  min-height: 50vh;
+  height: 100%;
+  display: flex;
+  gap: 12px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.Loader {
+  transform-origin: center center;
+  animation: spin 2s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.StateButton {
+  width: 120px;
+  padding-right: 30px;
+}
+
+.SpinIcon {
+  animation: spin 1s linear infinite;
+}
+
+.FileUploadStatus {
+  margin-top: 4px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.ErrorStatusWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: flex-start;
+}
+
+.ErrorMessage {
+  font-size: 11px;
+  color: $error-text;
+  font-weight: 400;
+  line-height: 1.3;
+  max-width: 100%;
+  text-align: left;
+}
+
+@media (max-width: $breakpoint-md) {
+  .Cols,
+  .ColsThree {
+    grid-column: auto;
+    grid-template-columns: 1fr;
+  }
+}

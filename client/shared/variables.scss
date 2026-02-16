@@ -1,0 +1,55 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap");
+
+// General colors
+body {
+  font-family: "Montserrat", sans-serif;
+}
+
+// Primary colors
+$primary-color-100: #e9f0f6;
+$primary-color-600: #7c8ebe;
+$primary-color-700: #6071a2;
+$primary-color-900: #45506a;
+
+// Secondary colors
+$secondary-color-100: #e7f1f4;
+$secondary-color-600: #476373;
+$secondary-color-700: #3e5360;
+$secondary-color-900: #333e46;
+
+// Tertiary colors
+$tertiary-color-100: #ecece8;
+$tertiary-color-600: #476373;
+$tertiary-color-700: #3e5360;
+$tertiary-color-800: #5c5950;
+$tertiary-color-900: #333e46;
+
+$neutral-50: #f7f7f7;
+$neutral-300: #c8c8c8;
+$neutral-600: #888;
+$neutral-500: #999999;
+$neutral-700: #7b7b7b;
+$neutral-950: #363636;
+
+$red-50: #f3e8ef;
+$red-300: #995282;
+
+$background-color: #13192c;
+$background-color-light: #2d3c6c;
+
+$border-color: #7a7a7a;
+$template-radius: 8px;
+
+// States
+$error-text: #dc2626;
+$warrning-text: #d97706;
+$success-color: #059669;
+
+// Breakpoints
+$breakpoint-xl: 1280px;
+$breakpoint-lg: 920px;
+$breakpoint-md: 722px;
+$breakpoint-sm: 420px;
+
+// Components values
+$input-padding: 11px 16px;

@@ -1,0 +1,193 @@
+@use "../../variables.scss" as *;
+
+.Button {
+  display: inline-block;
+  position: relative;
+  padding: 11px 16px;
+  margin-block: 8px;
+  background-color: $primary-color-700;
+  color: $neutral-50;
+  border: 1px solid $primary-color-700;
+  border-radius: $template-radius;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+
+  &:hover {
+    background-color: $primary-color-700;
+  }
+
+  &:active {
+    background-color: $primary-color-900;
+  }
+
+  &:disabled {
+    color: $neutral-50;
+    background-color: $neutral-500;
+  }
+
+  // Color variants
+  &.Secondary {
+    background-color: $secondary-color-600;
+    border: 1px solid $secondary-color-600;
+
+    &:hover {
+      background-color: $secondary-color-700;
+    }
+
+    &:active {
+      background-color: $secondary-color-900;
+    }
+  }
+
+  &.Tertiary {
+    background-color: $tertiary-color-600;
+    border: 1px solid $tertiary-color-600;
+
+    &:hover {
+      background-color: $tertiary-color-700;
+    }
+
+    &:active {
+      background-color: $tertiary-color-900;
+    }
+  }
+
+  &.Small {
+    padding-block: 0;
+  }
+}
+
+.ButtonInner {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 8px;
+  position: relative;
+
+  &.ReverseCol {
+    flex-direction: row-reverse;
+  }
+
+  &.NoGap {
+    gap: 0;
+  }
+}
+
+.Icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+}
+
+.Button.Disabled {
+  color: $neutral-50;
+  background-color: $neutral-500;
+}
+
+.Button .ButtonTitle {
+  font-size: 12px;
+  font-weight: 700;
+  color: $neutral-50;
+  align-self: center;
+
+  &.Small {
+    font-size: 12px;
+  }
+
+  &.Medium {
+    font-size: 16px;
+  }
+}
+
+.IconBox {
+  padding: 8px;
+
+  .ButtonInner {
+    gap: 0;
+  }
+}
+
+.Button.Link,
+.Button.Ghost,
+.Button.Icon {
+  background-color: transparent;
+  border: none;
+  padding-inline: 0;
+  color: $primary-color-900;
+  box-shadow: none;
+
+  .ButtonTitle {
+    color: $primary-color-900;
+  }
+
+  &:hover {
+    color: $primary-color-700;
+
+    .ButtonTitle {
+      color: $primary-color-700;
+    }
+  }
+
+  &:disabled {
+    color: $neutral-600;
+
+    .ButtonTitle {
+      color: $neutral-600;
+    }
+  }
+}
+
+.Button.Icon {
+  padding: 0;
+
+  .ButtonInner {
+    gap: 0;
+  }
+}
+
+.Button.Link {
+  .ButtonInner::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background-color: transparent;
+    transition: all 0.3s ease;
+  }
+
+  &:hover {
+    .ButtonInner::after {
+      background-color: $primary-color-600;
+      width: 100%;
+    }
+  }
+}
+
+.Button.LinkActive,
+.Button.LinkBox {
+  background: transparent;
+  position: relative;
+  border: none;
+
+  .ButtonTitle {
+    color: $primary-color-600;
+  }
+}
+
+.Button.LinkActive,
+.Button.LinkBox:hover {
+  &::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    transform: translate(-50%, -50%);
+    height: 1px;
+    background-color: $primary-color-600;
+  }
+}

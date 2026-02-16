@@ -1,0 +1,54 @@
+@use "../../variables.scss" as *;
+
+.Badge {
+  text-align: center;
+  padding: 4px 16px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 24px;
+}
+
+.Title {
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.BadgeSuccess {
+  color: $secondary-color-100;
+  background-color: $success-color;
+}
+
+.BadgeAlert {
+  color: $secondary-color-100;
+  background-color: $warrning-text;
+}
+
+.BadgeError {
+  color: $secondary-color-100;
+  background-color: $error-text;
+}
+
+.BadgeBlue {
+  color: $secondary-color-700;
+  background-color: $secondary-color-100;
+}
+
+.BadgePink {
+  color: $red-300;
+  background-color: $red-50;
+}
+
+.BadgeLight {
+  color: $tertiary-color-800;
+  background-color: $tertiary-color-100;
+}
+
+.Icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+}

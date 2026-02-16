@@ -1,0 +1,51 @@
+{
+  "name": "react-widget",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev:list": "cd react-posts-list && vite",
+    "dev:dog": "cd react-dog-list && vite",
+    "dev:dog-detail": "cd react-dog-detail && vite",
+    "dev:litters": "cd react-litters && vite",
+    "dev:matings": "cd react-matings && vite",
+    "dev:chs": "cd react-chs && vite",
+    "dev:young-evaluations-results": "cd react-young-evaluations-results && vite",
+    "dev:bonitation-results": "cd react-bonitation-results && vite",
+    "dev:bonitations-detail": "cd react-bonitations-detail && vite",
+    "dev:evaluations-detail": "cd react-evaluations-detail && vite",
+    "dev:application": "cd react-application && vite",
+    "build:list": "cd react-posts-list && vite build",
+    "build:dog-detail": "cd react-dog-detail && vite build",
+    "build:litters": "cd react-litters && vite build",
+    "build:matings": "cd react-matings && vite build",
+    "build:chs": "cd react-chs && vite build",
+    "build:bonitations-detail": "cd react-bonitations-detail && vite build",
+    "build:bonitation-results": "cd react-bonitation-results && vite build",
+    "build:young-evaluations-results": "cd react-young-evaluations-results && vite build",
+    "build:evaluations-detail": "cd react-evaluations-detail && vite build",
+    "build:application": "cd react-application && vite build",
+    "build": "npm run build:list && npm run build:litters && npm run build:dog-detail && npm run build:matings && npm run build:chs && npm run build:young-evaluations-results && npm run build:bonitation-results && npm run build:evaluations-detail && npm run build:bonitations-detail"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.79.0",
+    "axios": "^1.9.0",
+    "classnames": "^2.5.1",
+    "lucide-react": "^0.525.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-router-dom": "^7.7.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.25.0",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^4.4.1",
+    "eslint": "^9.25.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.19",
+    "globals": "^16.0.0",
+    "sass": "^1.89.1",
+    "vite": "^6.3.5"
+  }
+}

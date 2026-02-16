@@ -1,0 +1,116 @@
+@use "../../../../shared/variables.scss" as *;
+
+.PageWraper {
+  background-color: $primary-color-100;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+
+  @media (max-width: $breakpoint-md) {
+    gap: 0;
+  }
+}
+
+.Header {
+  display: flex;
+  align-items: center;
+  padding-inline: 0px;
+
+  @media (max-width: $breakpoint-md) {
+    flex-direction: column-reverse;
+  }
+}
+
+.MainHeading {
+  width: 100%;
+}
+
+.BadgesWrapper {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+  justify-content: flex-end;
+  align-items: flex-end;
+
+  @media (max-width: $breakpoint-md) {
+    justify-content: flex-start;
+    align-items: flex-start;
+  }
+}
+
+.dialogContent {
+  width: 100%;
+  margin-right: 5%;
+  margin-left: 5%;
+}
+
+.Part {
+  margin-block: 30px;
+}
+
+.PaddingInline {
+  @media (min-width: $breakpoint-md) {
+    padding-inline: 64px;
+  }
+}
+
+.PaddingInlineCard {
+  @media (min-width: $breakpoint-md) {
+    padding-inline: 32px;
+  }
+}
+
+.Link {
+  font-weight: 800;
+  &:hover {
+    cursor: pointer;
+  }
+}
+
+.Col {
+  display: flex;
+  flex-direction: column;
+}
+
+.wpContentReset {
+    line-height: 1.6;
+    word-wrap: break-word;
+}
+
+.wpContentReset div,
+.wpContentReset p {
+    margin-bottom: 1em !important;
+    line-height: 1.5;
+}
+
+.wpContentReset table {
+    all: revert;
+    border-collapse: collapse;
+    width: 100%;
+    margin: 15px 0;
+}
+
+.wpContentReset td, .wpContentReset th {
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+
+.wpContentReset h1, .wpContentReset h2, .wpContentReset h3 .wpContentReset p {
+    all: revert;
+    margin-bottom: 0.5em;
+    color: inherit;
+}
+
+.wpContentReset hr {
+  background-color: #476373 !important;
+}
+
+.wpContentReset a {
+    color: #007bff;
+    text-decoration: underline;
+}
+
+.NotClickable {
+  cursor: default !important;
+  pointer-events: none;
+}

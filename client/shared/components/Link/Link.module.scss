@@ -1,0 +1,11 @@
+@use "../../variables.scss" as *;
+
+a.Link {
+  color: $primary-color-600;
+}
+
+.Link {
+  text-decoration: none;
+  font-weight: bold;
+  color: #000;
+}

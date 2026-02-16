@@ -1,0 +1,74 @@
+@use "../../variables.scss" as *;
+
+.Item {
+  display: flex;
+  border-bottom: 1px solid $neutral-300;
+  padding-block: 10px;
+}
+
+.BorderBottom {
+  border-bottom: 0px;
+}
+
+.LabelCol {
+  display: flex;
+  align-items: center;
+  min-width: 20%;
+  margin-right: 20px;
+
+  > * {
+    font-family: "Montserrat", sans-serif;
+  }
+}
+
+.Icon {
+  margin-right: 12px;
+}
+
+.ContentCol {
+  min-width: 80%;
+  display: flex;
+  align-items: center;
+
+  > *:not(:first-child) {
+    margin-left: 6px;
+  }
+
+  > * {
+    font-family: "Montserrat", sans-serif;
+  }
+}
+
+@media (max-width: $breakpoint-lg) {
+  .Item {
+    flex-direction: column;
+    row-gap: 8px;
+  }
+
+  .LabelCol,
+  .ContentCol {
+    min-width: 100%;
+  }
+
+  .LabelCol {
+    font-size: 12px;
+  }
+}
+
+.Extended {
+  .ContentCol {
+    min-width: 70%;
+  }
+
+  .ExtendedCol {
+    flex: 1;
+    text-align: end;
+  }
+}
+
+@media (max-width: $breakpoint-lg) {
+  .Item {
+    row-gap: 0px;
+    padding-block: 8px;
+  }
+}

@@ -1,0 +1,57 @@
+@use "../../../../shared/variables.scss" as *;
+
+$line-height: 250px;
+
+.GalleryContainer {
+  justify-content: stretch;
+  align-items: stretch;
+  display: flex;
+  flex-wrap: wrap;
+
+  gap: 8px;
+  overflow: hidden;
+  width: 100%;
+  min-height: $line-height;
+  padding-inline: 64px;
+}
+
+.ImgWrapper.ImgWrapper {
+  flex: 1 1 calc(25% - 32px);
+  height: $line-height;
+  width: 100%;
+  cursor: pointer;
+  overflow: hidden;
+
+  &:nth-child(n + 9) {
+    display: none;
+  }
+}
+
+.GalleryImg.GalleryImg {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  overflow: hidden;
+
+  transition: transform 0.5s ease;
+
+  &:hover {
+    transform: scale(1.03);
+  }
+}
+
+@media (max-width: $breakpoint-lg) {
+  .GalleryContainer {
+    flex-direction: column;
+    padding-inline: 0;
+    width: 100%;
+  }
+}
+
+@media (min-width: $breakpoint-lg) {
+  .SingleImage .ImgWrapper {
+    .GalleryImg {
+      width: 40%;
+    }
+  }
+}

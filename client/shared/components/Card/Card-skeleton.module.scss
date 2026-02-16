@@ -1,0 +1,108 @@
+@keyframes shimmer {
+  0% {
+    background-position: -200px 0;
+  }
+  100% {
+    background-position: 200px 0;
+  }
+}
+
+$skeleton-bg: #e0e0e0;
+$skeleton-gradient: linear-gradient(
+  90deg,
+  #e0e0e0 25%,
+  #f0f0f0 50%,
+  #e0e0e0 75%
+);
+
+.Card {
+  max-width: 900px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  padding: 24px;
+  margin: auto;
+}
+
+.Inner {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.ImagePlaceholder {
+  width: 140px;
+  height: 140px;
+  border-radius: 8px;
+  background: $skeleton-gradient;
+  background-size: 400px 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+.Content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.Body {
+  display: flex;
+  gap: 32px;
+}
+
+.Rows {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.Label {
+  font-size: 14px;
+  color: #999;
+  align-self: center;
+}
+
+.SkeletonLine {
+  height: 32px;
+  border-radius: 4px;
+  background: $skeleton-gradient;
+  background-size: 400px 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+.Header {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.Badges {
+  display: flex;
+  gap: 12px;
+}
+
+.Footer {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.Badge {
+  width: 97px;
+  height: 32px;
+  border-radius: 20px;
+  background: $skeleton-gradient;
+  background-size: 400px 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+.Button {
+  width: 80px;
+  height: 16px;
+  border-radius: 4px;
+  background: $skeleton-gradient;
+  background-size: 400px 100%;
+  animation: shimmer 1.5s infinite;
+}

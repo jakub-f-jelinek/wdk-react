@@ -1,0 +1,29 @@
+@use "../../variables.scss" as *;
+
+.Pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  overflow: hidden;
+  width: calc(100% - 64px);
+  margin-inline: 32px;
+
+  .Button,
+  .ButtonPrev,
+  .ButtonNext {
+    box-shadow: none;
+  }
+}
+
+.ButtonPrev {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ButtonInner:hover {
+  &::after {
+    height: 0;
+  }
+}

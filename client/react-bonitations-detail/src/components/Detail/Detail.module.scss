@@ -1,0 +1,111 @@
+@use "../../../../shared/variables.scss" as *;
+
+.PageWrapper {
+  background-color: $primary-color-100;
+  display: flex;
+  flex-direction: column;
+}
+
+.InfoWrapper {
+  gap: 32px;
+  margin-top: 24px;
+  margin-bottom: 32px;
+}
+
+.Header {
+  display: flex;
+  align-items: center;
+
+  h3 {
+    margin: 0;
+  }
+}
+
+.MainHeading {
+  width: 100%;
+  font-size: 32px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #1E262E !important;
+}
+
+.SubHeading {
+  font-size: 24px;
+  margin-block: 0;
+}
+
+.HeadingSmall {
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-block: 0;
+}
+
+.Icon {
+  width: 20px;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Part {
+  margin-block: 30px;
+}
+
+.PaddingInlineCard {
+  padding-inline: 32px;
+}
+
+.Column {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: start;
+  margin-block: 20px;
+}
+
+.Link {
+  font-weight: 800;
+  &:hover {
+    cursor: pointer;
+  }
+}
+
+.Col {
+  display: flex;
+  flex-direction: column;
+}
+
+.ButtonLink.ButtonLink {
+  font-size: 16px;
+}
+
+button {
+  font-family: Montserrat;
+}
+
+.dialogContent {
+  width: 100%;
+  margin-right: 5%;
+  margin-left: 5%;
+}
+
+@media (min-width: $breakpoint-md) {
+  .InfoWrapper {
+    gap: 64px;
+  }
+}
+
+@media (max-width: $breakpoint-md) {
+  .PaddingInlineCard {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+  }
+
+  .Column {
+    width: 100%;
+  }
+}

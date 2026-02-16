@@ -1,0 +1,62 @@
+.Wrapper {
+  position: relative;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.Wrapper > * {
+  pointer-events: auto;
+  position: relative;
+}
+
+.SubTitle.SubTitle {
+  margin-top: 0;
+}
+
+.Tooltip {
+  z-index: 100;
+  background-color: #fff;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+
+  position: absolute;
+  top: -10px;
+  left: 0;
+  padding: 4px 12px;
+  pointer-events: none;
+}
+
+.SvgTooltip {
+  border: 1px solid #ccc;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  padding: 8px 12px;
+  pointer-events: none;
+  min-width: 120px;
+  white-space: nowrap;
+  font-size: 14px;
+}
+
+.SvgTooltipPortal {
+  position: fixed;
+  pointer-events: none;
+}
+
+.Info {
+  background-color: rgb(45, 45, 45);
+}
+
+.InfoText {
+  color: #fff;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.NoText {
+  margin-block: 0;
+}

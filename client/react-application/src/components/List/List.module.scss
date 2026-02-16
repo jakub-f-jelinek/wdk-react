@@ -1,0 +1,23 @@
+.PageWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.Wrapper {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.List {
+  display: flex;
+  flex-direction: column;
+  row-gap: 32px;
+}
+
+.ButtonWrapper {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+}
